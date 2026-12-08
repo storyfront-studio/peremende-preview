@@ -163,6 +163,8 @@ footer .lg{display:inline-block;background:#fff;border-radius:16px;padding:8px 1
 footer nav{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:18px 0}footer a{color:#fff;text-decoration:none}
 footer small{display:block;margin-top:18px;opacity:.75}
 .float{position:fixed;right:14px;bottom:14px;z-index:30;background:#1FA855;color:#fff;font:800 16px 'Baloo 2';border-radius:99px;padding:11px 20px;text-decoration:none;box-shadow:0 12px 24px -10px rgba(0,0,0,.55);border:3px solid #fff}
+.totop{position:fixed;left:14px;bottom:14px;z-index:31;width:50px;height:50px;border-radius:50%;border:3px solid #fff;background:var(--red);color:#fff;font:800 24px/1 'Baloo 2';cursor:pointer;box-shadow:0 12px 24px -10px rgba(0,0,0,.55);opacity:0;visibility:hidden;translate:0 16px;transition:opacity .25s,translate .25s,visibility .25s}
+.totop.show{opacity:1;visibility:visible;translate:0 0}
 .stage .tap{bottom:76px}
 .js .rv{opacity:0;translate:0 28px;transition:opacity .6s,translate .6s cubic-bezier(.2,1.2,.4,1)}
 .js .rv.in{opacity:1;translate:0 0}
